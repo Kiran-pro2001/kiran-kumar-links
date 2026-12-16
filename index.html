@@ -8,49 +8,59 @@
   <meta property="og:title" content="Kiran Kumar — Software Engineer turned Entrepreneur" />
   <meta property="og:description" content="All official social links and direct channels to connect with Kiran Kumar." />
   <meta property="og:type" content="website" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230F172A'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui, sans-serif' font-weight='600' font-size='26' fill='%23F8FAFC'%3EKK%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2385F0C1' stroke='%23111111' stroke-width='4'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia, serif' font-weight='700' font-size='26' fill='%23111111'%3EKK%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #f7f8f6;
-      --bg-accent: radial-gradient(900px 500px at 50% -10%, rgba(15, 118, 110, 0.06), transparent 70%);
+      /* Hatch-inspired palette: Off White, Pure Black, Mint, Sky, Peach, Orchid */
+      --bg: #f6f3ec;
       --surface: #ffffff;
-      --surface-hover: #fbfcfb;
-      --border: rgba(15, 23, 42, 0.08);
-      --border-hover: rgba(15, 23, 42, 0.18);
-      --text-primary: #0f172a;
-      --text-secondary: #475569;
-      --text-muted: #64748b;
-      --accent: #0f766e;
-      --accent-soft: rgba(15, 118, 110, 0.09);
-      --whatsapp: #128c7e;
-      --whatsapp-hover: #0e7267;
-      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.03);
-      --shadow-hover: 0 6px 20px rgba(15, 23, 42, 0.05);
-      --radius: 14px;
-      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --surface-hover: #fffdf9;
+      --ink: #111111;
+      --text-secondary: #404040;
+      --text-muted: #666666;
+      --border: rgba(17, 17, 17, 0.14);
+      --border-strong: #111111;
+
+      --mint: #85f0c1;
+      --mint-hover: #6de8b2;
+      --mint-soft: #e2fbf0;
+      --sky-soft: #e2effe;
+      --peach-soft: #feecd9;
+      --orchid-soft: #fce3f2;
+
+      --shadow-sm: 0 1px 2px rgba(17, 17, 17, 0.04);
+      --shadow-hover: 0 4px 0 rgba(17, 17, 17, 0.08);
+      --radius: 12px;
+      --radius-btn: 8px;
+
+      --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
       --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
     }
 
     @media (prefers-color-scheme: dark) {
       :root {
-        --bg: #0b0f14;
-        --bg-accent: radial-gradient(900px 500px at 50% -10%, rgba(20, 184, 166, 0.08), transparent 70%);
-        --surface: #121821;
-        --surface-hover: #171f2b;
-        --border: rgba(248, 250, 252, 0.08);
-        --border-hover: rgba(248, 250, 252, 0.2);
-        --text-primary: #f1f5f9;
-        --text-secondary: #cbd5e1;
-        --text-muted: #94a3b8;
-        --accent: #2dd4bf;
-        --accent-soft: rgba(45, 212, 191, 0.1);
-        --whatsapp: #16a34a;
-        --whatsapp-hover: #15803d;
+        --bg: #121212;
+        --surface: #1b1b1b;
+        --surface-hover: #222222;
+        --ink: #f6f3ec;
+        --text-secondary: #cfccc4;
+        --text-muted: #9e9b93;
+        --border: rgba(246, 243, 236, 0.14);
+        --border-strong: #f6f3ec;
+
+        --mint: #85f0c1;
+        --mint-hover: #6de8b2;
+        --mint-soft: rgba(133, 240, 193, 0.16);
+        --sky-soft: rgba(123, 182, 249, 0.16);
+        --peach-soft: rgba(251, 199, 147, 0.16);
+        --orchid-soft: rgba(240, 140, 201, 0.18);
+
         --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
-        --shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.35);
+        --shadow-hover: 0 4px 0 rgba(246, 243, 236, 0.08);
       }
     }
 
@@ -69,9 +79,7 @@
     body {
       font-family: var(--font-sans);
       background-color: var(--bg);
-      background-image: var(--bg-accent);
-      background-repeat: no-repeat;
-      color: var(--text-primary);
+      color: var(--ink);
       line-height: 1.55;
       min-height: 100vh;
       display: flex;
@@ -82,7 +90,7 @@
       width: 100%;
       max-width: 760px;
       margin: 0 auto;
-      padding: 64px 24px 48px;
+      padding: 68px 24px 48px;
       flex: 1;
     }
 
@@ -91,50 +99,37 @@
       margin-bottom: 48px;
     }
 
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 5px 12px;
-      border-radius: 999px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      font-family: var(--font-mono);
-      font-size: 12px;
-      color: var(--text-secondary);
-      margin-bottom: 20px;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .badge-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--accent);
-      flex-shrink: 0;
-    }
-
     h1 {
-      font-size: clamp(2rem, 4.5vw, 2.75rem);
-      font-weight: 600;
-      letter-spacing: -0.03em;
-      line-height: 1.15;
-      color: var(--text-primary);
-      margin-bottom: 8px;
+      font-family: var(--font-display);
+      font-size: clamp(2.25rem, 5vw, 3rem);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.1;
+      color: var(--ink);
+      margin-bottom: 10px;
     }
 
     .subtitle {
+      display: inline-block;
       font-size: clamp(1.05rem, 2.2vw, 1.2rem);
-      font-weight: 500;
-      color: var(--accent);
-      margin-bottom: 14px;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 16px;
       letter-spacing: -0.01em;
+      background: linear-gradient(transparent 64%, var(--mint) 64%);
+      padding: 0 2px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .subtitle {
+        background: linear-gradient(transparent 64%, rgba(133, 240, 193, 0.35) 64%);
+      }
     }
 
     .intro {
       font-size: 15.5px;
       color: var(--text-secondary);
-      max-width: 560px;
+      max-width: 540px;
       margin-bottom: 28px;
     }
 
@@ -151,19 +146,19 @@
       align-items: center;
       gap: 9px;
       padding: 11px 18px;
-      border-radius: 12px;
+      border-radius: var(--radius-btn);
       font-size: 14px;
-      font-weight: 500;
+      font-weight: 600;
       text-decoration: none;
-      transition: transform 0.16s ease, background-color 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+      transition: transform 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
       cursor: pointer;
-      border: 1px solid transparent;
+      border: 1.5px solid var(--border-strong);
       line-height: 1;
     }
 
     .btn:focus-visible,
     .link-card:focus-visible {
-      outline: 2px solid var(--accent);
+      outline: 2px solid var(--border-strong);
       outline-offset: 2px;
     }
 
@@ -174,26 +169,25 @@
     }
 
     .btn-whatsapp {
-      background-color: var(--whatsapp);
-      color: #ffffff;
-      box-shadow: 0 2px 10px rgba(18, 140, 126, 0.18);
+      background-color: var(--mint);
+      color: #111111;
+      box-shadow: var(--shadow-sm);
     }
 
     .btn-whatsapp:hover {
-      background-color: var(--whatsapp-hover);
+      background-color: var(--mint-hover);
       transform: translateY(-1px);
+      box-shadow: var(--shadow-hover);
     }
 
     .btn-secondary {
       background-color: var(--surface);
-      color: var(--text-primary);
-      border-color: var(--border);
+      color: var(--ink);
       box-shadow: var(--shadow-sm);
     }
 
     .btn-secondary:hover {
       background-color: var(--surface-hover);
-      border-color: var(--border-hover);
       transform: translateY(-1px);
       box-shadow: var(--shadow-hover);
     }
@@ -201,13 +195,13 @@
     .btn-meta {
       font-family: var(--font-mono);
       font-size: 12px;
-      opacity: 0.85;
-      font-weight: 400;
+      opacity: 0.8;
+      font-weight: 500;
     }
 
     /* Sections */
     .section {
-      margin-bottom: 34px;
+      margin-bottom: 36px;
     }
 
     .section-title {
@@ -234,12 +228,12 @@
       gap: 12px;
       padding: 13px 15px;
       background: var(--surface);
-      border: 1px solid var(--border);
+      border: 1.5px solid var(--border);
       border-radius: var(--radius);
       text-decoration: none;
       color: inherit;
       box-shadow: var(--shadow-sm);
-      transition: transform 0.16s ease, border-color 0.16s ease, background-color 0.16s ease, box-shadow 0.16s ease;
+      transition: transform 0.15s ease, border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
       cursor: pointer;
       width: 100%;
       text-align: left;
@@ -248,7 +242,7 @@
 
     .link-card:hover {
       background: var(--surface-hover);
-      border-color: var(--border-hover);
+      border-color: var(--border-strong);
       transform: translateY(-1px);
       box-shadow: var(--shadow-hover);
     }
@@ -267,19 +261,26 @@
     .icon-box {
       width: 36px;
       height: 36px;
-      border-radius: 10px;
-      background: var(--bg);
+      border-radius: 9px;
+      background: var(--sky-soft);
       border: 1px solid var(--border);
       display: grid;
       place-items: center;
-      color: var(--text-primary);
+      color: var(--ink);
       flex-shrink: 0;
-      transition: color 0.16s ease, border-color 0.16s ease;
+      transition: border-color 0.15s ease;
+    }
+
+    .section-social .icon-box {
+      background: var(--peach-soft);
+    }
+
+    .section-messaging .icon-box {
+      background: var(--mint-soft);
     }
 
     .link-card:hover .icon-box {
-      color: var(--accent);
-      border-color: var(--border-hover);
+      border-color: var(--border-strong);
     }
 
     .icon-box svg {
@@ -293,8 +294,8 @@
 
     .platform {
       font-size: 14px;
-      font-weight: 500;
-      color: var(--text-primary);
+      font-weight: 600;
+      color: var(--ink);
       line-height: 1.25;
       display: flex;
       align-items: center;
@@ -304,11 +305,19 @@
     .tag {
       font-family: var(--font-mono);
       font-size: 10.5px;
-      padding: 1px 6px;
-      border-radius: 6px;
-      background: var(--accent-soft);
-      color: var(--accent);
+      padding: 2px 6px;
+      border-radius: 5px;
+      background: var(--orchid-soft);
+      color: var(--ink);
       font-weight: 500;
+    }
+
+    .tag-mint {
+      background: var(--mint-soft);
+    }
+
+    .tag-sky {
+      background: var(--sky-soft);
     }
 
     .handle {
@@ -326,11 +335,11 @@
       flex-shrink: 0;
       display: flex;
       align-items: center;
-      transition: transform 0.16s ease, color 0.16s ease;
+      transition: transform 0.15s ease, color 0.15s ease;
     }
 
     .link-card:hover .card-action {
-      color: var(--text-primary);
+      color: var(--ink);
       transform: translate(1px, -1px);
     }
 
@@ -351,7 +360,7 @@
     footer {
       margin-top: 52px;
       padding-top: 24px;
-      border-top: 1px solid var(--border);
+      border-top: 1.5px solid var(--border);
       display: flex;
       flex-direction: column;
       gap: 10px;
@@ -379,7 +388,7 @@
       bottom: 24px;
       left: 50%;
       transform: translateX(-50%) translateY(16px);
-      background: var(--text-primary);
+      background: var(--ink);
       color: var(--bg);
       padding: 9px 16px;
       border-radius: 999px;
@@ -399,7 +408,7 @@
 
     @media (max-width: 620px) {
       .container {
-        padding: 40px 18px 36px;
+        padding: 44px 18px 36px;
       }
 
       .grid {
@@ -420,10 +429,6 @@
 <body>
   <main class="container">
     <header class="hero">
-      <div class="badge">
-        <span class="badge-dot" aria-hidden="true"></span>
-        <span>Open to meaningful conversations</span>
-      </div>
       <h1>Kiran Kumar</h1>
       <p class="subtitle">Software Engineer turned Entrepreneur</p>
       <p class="intro">
@@ -471,7 +476,7 @@
     </header>
 
     <!-- Work, Code & Writing -->
-    <section class="section" aria-labelledby="work-heading">
+    <section class="section section-work" aria-labelledby="work-heading">
       <h2 class="section-title" id="work-heading">Work, Code &amp; Writing</h2>
       <div class="grid">
         <a class="link-card featured" href="https://www.linkedin.com/in/kiran-kumar-sde/" target="_blank" rel="noopener noreferrer">
@@ -562,7 +567,7 @@
     </section>
 
     <!-- Video & Social -->
-    <section class="section" aria-labelledby="social-heading">
+    <section class="section section-social" aria-labelledby="social-heading">
       <h2 class="section-title" id="social-heading">Video &amp; Social</h2>
       <div class="grid">
         <a class="link-card" href="https://www.youtube.com/@KiranKumar-wu9fp" target="_blank" rel="noopener noreferrer">
@@ -573,7 +578,7 @@
               </svg>
             </span>
             <div class="card-text">
-              <div class="platform">YouTube <span class="tag">Personal</span></div>
+              <div class="platform">YouTube <span class="tag tag-sky">Personal</span></div>
               <div class="handle">@KiranKumar-wu9fp</div>
             </div>
           </div>
@@ -590,7 +595,7 @@
               </svg>
             </span>
             <div class="card-text">
-              <div class="platform">YouTube <span class="tag">NGO</span></div>
+              <div class="platform">YouTube <span class="tag tag-mint">NGO</span></div>
               <div class="handle">@codingmuggers2754</div>
             </div>
           </div>
@@ -672,7 +677,7 @@
     </section>
 
     <!-- Messaging -->
-    <section class="section" aria-labelledby="messaging-heading">
+    <section class="section section-messaging" aria-labelledby="messaging-heading">
       <h2 class="section-title" id="messaging-heading">Messaging</h2>
       <div class="grid">
         <a class="link-card" href="https://telegram.me/kiranprodev" target="_blank" rel="noopener noreferrer">
